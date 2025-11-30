@@ -60,18 +60,6 @@ xiaochaib edited this page 2 weeks ago · [12 revisions](https://github.com/xiao
 前言
 零基础部署V2Ray（Vmess+Vless）、Xray、SS、Trojan、reality、Hysteria(1+2)、Naive、TUIC、XTLS等协议的节点，并且有后台面板方便查看和设置节点信息，对小白非常友好，请结合以下步骤进行操作。
 
-VPS服务器购买
-自建节点的前提是需要有一台VPS服务器，推荐使用[搬瓦工（Bandwagon Host）](https://bwh88.net/aff.php?aff=71506)，非常稳定，不满意支持退款，不用担心跑路。
-
-线路名称	处理器	内存大小	硬盘容量	带宽	流量	价格	链接
-性价比	2 核	1024 MB	20 GB	1 G	1 TB / 月	$49.99 / 年	[购买](https://bwh88.net/aff.php?aff=71506&pid=44)
-CN2 GIA高端	2 核	1 GB	20 GB	2.5 G	1000GB / 月	$49.99 / 季 or $169.99 / 年	[购买](https://bwh88.net/aff.php?aff=71506&pid=87)
-香港	2 核	2048 MB	40 GB	1 G	500GB / 月	$89.99 / 月	[购买](https://bwh88.net/aff.php?aff=71506&pid=95)
-对于绝大多数用户来说，CN2线路已经满足；非常追求超极致速度、且有多人合租、钱包厚的朋友优先选择CN2 GIA或香港线路
-如果跳转到购买链接提示：Out of Stock说明没库存了，香港机一般很紧俏
-搬瓦工优惠码：**BWHCGLUKKB**
-如果真的不想自建，想用机场，那么我推荐你使用搬瓦工官方JMS机场，非常稳定、不跑路！
-[搬瓦工JMS机场使用图文指引！点我~](https://github.com/bigtouchai/chaiwiki/wiki/%E6%9C%80%E7%A8%B3%E6%9C%BA%E5%9C%BA%EF%BC%9A%E6%90%AC%E7%93%A6%E5%B7%A5Just-My-Socks-%E6%9C%BA%E5%9C%BA%E5%A6%82%E4%BD%95%E8%B4%AD%E4%B9%B0%E4%BD%BF%E7%94%A8%E3%80%81%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E5%AE%A2%E6%88%B7%E7%AB%AF)
 
 SSH连接工具
 任选其中一个即可
