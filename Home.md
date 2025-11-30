@@ -130,15 +130,3 @@ Windows、MacBook：[v2rayN下载](https://github.com/2dust/v2rayN/releases/tag/
 MacBook打开软件提示损坏解决方法：[MacBook打开软件提示损坏解决方法](https://zhuanlan.zhihu.com/p/135948430)
 MacBook打开软件提示无法验证软件安全性：[MacBook打开软件提示无法验证安全性解决方法](https://zhuanlan.zhihu.com/p/489710134)
 
-苹果IOS、iPad、M芯片MacBook：App Store中，登录非国区账号，安装Shadowrocket小火箭（推荐，协议支持全面、便宜）
-不管是iPad平板还是iPhone手机，比较推荐的科学上网软件必定是：Shadowrocket，但是需要注册一个非国区或美区账号才能进行购买，目前是2.99美刀约20块人民币，注册美区账号和充值购买也非常简单，请参考以下两篇文章。
-如何注册美区Apple ID:https://zhuanlan.zhihu.com/p/30761252365
-美区账号如何充值：https://zhuanlan.zhihu.com/p/636121931
-注册美区ID并按以上方法充值后，在App Store中搜索Shadowrocket购买并下载安装
-
-安卓/Android：[NekoBox下载](https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.0)
-
-结尾
-一郑重声明：请合理使用科学上网于学习知识、外贸或科研工作方面，遵守当地相关规定
-搬瓦工30天内新账户支持退款，请按以下操作，refunds，按提示交工单，不懂英文的请打开浏览器翻译
-image
