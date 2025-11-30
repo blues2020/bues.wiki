@@ -1,1 +1,1 @@
--
+[-](https://github.com/xiaochaib/chaiwiki.wiki.git)
