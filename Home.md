@@ -1,6 +1,3 @@
-零基础新手节点搭建教程、S‐UI面板自建上网节点、包含多协议应有尽有、一次学会
-前言
-零基础部署V2Ray（Vmess+Vless）、Xray、SS、Trojan、reality、Hysteria(1+2)、Naive、TUIC、XTLS等协议的节点，并且有后台面板方便查看和设置节点信息，对小白非常友好，请结合以下步骤进行操作。
 SSH连接工具
 任选其中一个即可
 FinalShell(推荐):[FinalShell下载](http://www.hostbuf.com/t/988.html)
